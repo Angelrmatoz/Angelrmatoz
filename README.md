@@ -14,7 +14,7 @@
 
 - ⚡ Fun fact **🎮 Passionate about PC gaming optimization | Exploring Linux gaming | Always learning new technologies**
 
-- 👨‍💻 All of my projects are available at **[https://angel-dev-portfolio.vercel.app/](https://www.angelmatos.dev/)**
+- 👨‍💻 All of my projects are available at **https://www.angelmatos.dev/**
 
 <h3 align="left">Connect with me:</h3>
 <table>
